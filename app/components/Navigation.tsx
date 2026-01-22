@@ -37,7 +37,7 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 md:py-4">
         <div className="flex items-center justify-between">
           <Link href="/" className="text-lg sm:text-xl font-bold text-white hover:text-gray-300 transition-colors duration-300">
-            Baibhav Mallick
+            Welcome
           </Link>
           <div className="flex gap-4 sm:gap-6">
             {navItems.map((item) => {
