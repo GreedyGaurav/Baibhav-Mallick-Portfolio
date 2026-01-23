@@ -96,13 +96,19 @@ export default function Home() {
         <footer className="border-t border-zinc-900 pt-20 pb-10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-8">
             <div className="flex gap-1">
-              {['Instagram', 'Artstation', 'LinkedIn'].map((platform) => (
+              {[
+                { name: 'Instagram', url: 'https://www.instagram.com/baibhav_draws?igsh=MW1pZDk1Njc2eXYwaQ==' },
+                { name: 'Artstation', url: 'https://baibhavmallick.artstation.com/' },
+                { name: 'LinkedIn', url: 'https://www.linkedin.com/in/baibhav-mallick-951a07231/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app' }
+              ].map((platform) => (
                 <a
-                  key={platform}
-                  href="#"
+                  key={platform.name}
+                  href={platform.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="px-6 py-2 text-sm font-medium text-zinc-400 hover:text-white hover:bg-zinc-900 rounded-full transition-all"
                 >
-                  {platform}
+                  {platform.name}
                 </a>
               ))}
             </div>
